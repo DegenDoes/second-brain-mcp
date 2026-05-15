@@ -108,7 +108,7 @@ If you hit the cap, the tool returns a clear "go upgrade" message rather than fa
 ## Local development
 
 ```bash
-git clone https://github.com/tom-osborne/second-brain-mcp.git
+git clone https://github.com/DegenDoes/second-brain-mcp.git
 cd second-brain-mcp
 npm install
 MCP_TOM_EMAIL=test@you.com npm run dev   # tsx in watch mode

@@ -1,0 +1,54 @@
+{
+  "name": "@tom-osborne/second-brain-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Tom Osborne's Second Brain — talk to Tom's voice-cloned AI agent built on 100+ interview answers + 21,000 marketing articles + 15 years of operator memory, from inside Claude Desktop, Claude Code, Cursor, or any MCP-compatible client.",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "second-brain-mcp": "./dist/server.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/server.ts",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tom-osborne",
+    "marketing",
+    "growth",
+    "ai-agent",
+    "second-brain",
+    "claude",
+    "cursor"
+  ],
+  "author": "Tom Osborne <contact@tomosborne.me>",
+  "license": "MIT",
+  "homepage": "https://tomosborne.me/cmo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tom-osborne/second-brain-mcp.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

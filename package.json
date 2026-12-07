@@ -46,10 +46,10 @@
   "homepage": "https://tomosborne.me/cmo",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DegenDoes/second-brain-mcp.git"
+    "url": "git+https://github.com/tomosborne-me/second-brain-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/DegenDoes/second-brain-mcp/issues"
+    "url": "https://github.com/tomosborne-me/second-brain-mcp/issues"
   },
   "publishConfig": {
     "access": "public"
